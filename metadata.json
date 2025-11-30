@@ -1,0 +1,8 @@
+{
+  "name": "Loopi Projeto Official",
+  "description": "Uma rede social de vídeos curtos dinâmica e imersiva, estilo TikTok, alimentada por IA.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
